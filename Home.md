@@ -1,0 +1,1 @@
+Welcome to the Project Ideas wiki! This is the place where I gather all my new ideas and little tests into one place. I plan to add project ideas as I come up with them. I would appreciate if you asked me first before stealing my ideas. Thank you!
